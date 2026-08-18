@@ -1,0 +1,7 @@
+# Runtime: none. The scanner is intentionally stdlib-only (ctypes, socket,
+# argparse, concurrent.futures, csv, json) so the Docker image and the
+# host install stay lean and the C<->Python boundary is the only moving
+# part beyond the standard library.
+#
+# Development / test tooling:
+pytest>=8.0
